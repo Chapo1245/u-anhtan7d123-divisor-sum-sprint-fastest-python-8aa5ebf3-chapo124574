@@ -1,7 +1,8 @@
 # Divisor Sum Sprint — fastest Python
 
 Exact sum of divisors for up to 128 integers below 2^62, built for the
-make.fun bounty `u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3`.
+make.fun bounty
+[u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3](https://make.fun/bounty/u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3).
 
 ![bounty](https://make.fun/badge/u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3.svg)
 ![rank](https://make.fun/badge/u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3/Chapo1245/u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3-chapo124574/rank.svg)
